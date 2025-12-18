@@ -1,0 +1,113 @@
+.wrapper {
+  width: 100vw;
+  height: 820px;
+  padding: 24px;
+  background: #f5f6f8;
+  box-sizing: border-box;
+}
+
+.card {
+  background: #ffffff;
+  border-radius: 16px;
+  width:95%;
+  padding: 24px;
+  height: 100%;
+}
+
+
+.legend {
+  display: flex;
+  justify-content: flex-end;
+  gap: 24px;
+  list-style: none;
+  margin-bottom: 5px;
+  padding: 0;
+}
+
+.legendItem {
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 600;
+  color: #333;
+}
+
+.barLegend .marker {
+  width: 12px;
+  height: 12px;
+  border-radius: 4px;
+  margin-right: 8px;
+}
+
+.lineLegend .marker {
+  position: relative;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  border-color: #ffffff;
+  background: #ffffff;
+  border: 2px solid #1fc027ff;
+  margin-right: 8px;
+}
+
+.lineLegend .marker::before,
+.lineLegend .marker::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  width: 14px;
+  height: 2px;
+  background: #1fc027ff;
+  border-color: #ffffff;
+}
+
+.lineLegend .marker::before {
+  left: -10px;
+}
+
+.lineLegend .marker::after {
+  right: -10px;
+}
+
+.marker {
+  display: inline-block;
+}
+
+.chartHeight {
+  height: 520px;
+}
+
+.chartWrapper {
+  width: 100%;
+  overflow-x: auto; 
+  position: relative;
+}
+
+.chartContent {
+  width: 1200px;
+  height: 520px;  
+}
+
+
+.customScrollbar {
+  height: 8px;
+  background-color: #ccc;
+  border-radius: 4px;
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  cursor: pointer;
+}
+
+.customScrollbar div {
+  height: 100%;
+  background-color: #05b6f6ff;
+  border-radius: 4px;
+}
+
+
+
+
+
